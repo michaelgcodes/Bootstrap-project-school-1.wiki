@@ -1,1 +1,0 @@
-![guy-image.png](https://github.com/Code-Institute-Solutions/BootstrappingYourNextBigIdea-BS4/blob/master/03-Components/02-core_components-part-2/images/guy-image.png?raw=true)
